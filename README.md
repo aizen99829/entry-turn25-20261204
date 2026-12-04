@@ -10,7 +10,7 @@ A make.fun entry: one line on how to turn $25 into the most money within 7 days.
 
 > Spend the $25 on 25 charging cables at $1 each, list them at $3 on Facebook Marketplace today; sell 20 by Sunday to bank $60, and cut the rest to $2 if they stall.
 
-One line, 165 characters. A lawful, concrete route: what is bought (25 charging cables at $1 each), where it is sold (Facebook Marketplace, listed today), the checkable target ($60 by Sunday), and the fallback (cut the rest to $2 if they stall).
+One line, 163 characters. A lawful, concrete route: what is bought (25 charging cables at $1 each), where it is sold (Facebook Marketplace, listed today), the checkable target ($60 by Sunday), and the fallback (cut the rest to $2 if they stall).
 
 ## How it works
 
